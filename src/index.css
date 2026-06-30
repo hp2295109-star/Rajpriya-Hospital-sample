@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Primary Medical Blue, Secondary Healthcare Green and custom colors */
+  --color-brand-blue: #0F6CBD;
+  --color-brand-green: #2E8B57;
+  --color-brand-blue-hover: #0c5697;
+  --color-brand-green-hover: #246f45;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+

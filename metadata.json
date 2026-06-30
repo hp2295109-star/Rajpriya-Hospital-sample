@@ -1,0 +1,6 @@
+{
+  "name": "Rajpriya Hospital",
+  "description": "Rajpriya Hospital in Industrial Area, Chhatamura, Raigarh provides compassionate healthcare, medical consultation, patient support, and quality hospital services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
